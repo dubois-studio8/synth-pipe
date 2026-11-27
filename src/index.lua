@@ -1,0 +1,2 @@
+-- synth-pipe — minimal Lua helper module
+-- Author: @dubois-studio8
